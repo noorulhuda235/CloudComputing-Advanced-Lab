@@ -1,0 +1,2 @@
+Cloud computing delivers computing services such as servers, storage, databases, and software over the internet.
+It lets users access resources on demand and scale them as needed, often paying only for what they use.
